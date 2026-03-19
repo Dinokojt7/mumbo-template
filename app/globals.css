@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+/* ─── Skin token systems ──────────────────────────────────────── */
+
+/* 1. Editorial (FarmAfrica-inspired) */
+[data-skin="editorial"] {
+  --skin-bg: #F8F4EE;
+  --skin-bg-dark: #1D2E23;
+  --skin-accent: #2D6A4F;
+  --skin-accent-light: #52B788;
+  --skin-text: #1a1a1a;
+  --skin-text-muted: #5a5a5a;
+  --skin-surface: #EEE8DF;
+  --skin-border: #D4C9B8;
+  --skin-radius-btn: 9999px;
+  --skin-radius-card: 0.75rem;
+  --skin-font-heading: 'Playfair Display', Georgia, serif;
+  --skin-font-body: 'Poppins', sans-serif;
+  --skin-font-ui: 'Poppins', sans-serif;
+  --skin-spacing-section: 7rem;
+  --skin-btn-padding: 0.75rem 2rem;
+  --skin-preheader-bg: #1D2E23;
+  --skin-preheader-text: #ffffff;
+}
+
+/* 2. Modern Clean (Laundryheap-inspired) */
+[data-skin="modern-clean"] {
+  --skin-bg: #ffffff;
+  --skin-bg-dark: #0a1628;
+  --skin-accent: #0066FF;
+  --skin-accent-light: #4d94ff;
+  --skin-text: #0a1628;
+  --skin-text-muted: #64748b;
+  --skin-surface: #f8fafc;
+  --skin-border: #e2e8f0;
+  --skin-radius-btn: 0.75rem;
+  --skin-radius-card: 1rem;
+  --skin-font-heading: 'Poppins', sans-serif;
+  --skin-font-body: 'Poppins', sans-serif;
+  --skin-font-ui: 'Poppins', sans-serif;
+  --skin-spacing-section: 6rem;
+  --skin-btn-padding: 0.75rem 1.75rem;
+  --skin-preheader-bg: #0a1628;
+  --skin-preheader-text: #ffffff;
+}
+
+/* 3. Bold Fashion (Kecks-inspired) */
+[data-skin="bold-fashion"] {
+  --skin-bg: #ffffff;
+  --skin-bg-dark: #151515;
+  --skin-accent: #151515;
+  --skin-accent-light: #444444;
+  --skin-text: #151515;
+  --skin-text-muted: #666666;
+  --skin-surface: #f5f5f5;
+  --skin-border: #e0e0e0;
+  --skin-radius-btn: 0px;
+  --skin-radius-card: 0px;
+  --skin-font-heading: 'Jost', sans-serif;
+  --skin-font-body: 'Jost', sans-serif;
+  --skin-font-ui: 'Jost', sans-serif;
+  --skin-spacing-section: 5.625rem;
+  --skin-btn-padding: 0.875rem 2.5rem;
+  --skin-preheader-bg: #151515;
+  --skin-preheader-text: #ffffff;
+}
+
+/* 4. Minimal Beauty (Dermastore-inspired) */
+[data-skin="minimal-beauty"] {
+  --skin-bg: #ffffff;
+  --skin-bg-dark: #0c3840;
+  --skin-accent: #0EB1BB;
+  --skin-accent-light: #5ecdd4;
+  --skin-text: #1a1a1a;
+  --skin-text-muted: #6b7280;
+  --skin-surface: #f7feff;
+  --skin-border: #d1f0f2;
+  --skin-radius-btn: 1rem;
+  --skin-radius-card: 1.25rem;
+  --skin-font-heading: 'DM Sans', sans-serif;
+  --skin-font-body: 'DM Sans', sans-serif;
+  --skin-font-ui: 'DM Sans', sans-serif;
+  --skin-spacing-section: 6rem;
+  --skin-btn-padding: 0.75rem 1.75rem;
+  --skin-preheader-bg: #0EB1BB;
+  --skin-preheader-text: #ffffff;
+}
+
+/* 5. Serif Elegant (Welliam-inspired) */
+[data-skin="serif-elegant"] {
+  --skin-bg: #ffffff;
+  --skin-bg-dark: #111111;
+  --skin-accent: #C9A96E;
+  --skin-accent-light: #dfc49a;
+  --skin-text: #111111;
+  --skin-text-muted: #777777;
+  --skin-surface: #fafaf8;
+  --skin-border: #e8e4dc;
+  --skin-radius-btn: 0px;
+  --skin-radius-card: 0px;
+  --skin-font-heading: 'Lora', Georgia, serif;
+  --skin-font-body: 'Outfit', sans-serif;
+  --skin-font-ui: 'Outfit', sans-serif;
+  --skin-spacing-section: 6.5rem;
+  --skin-btn-padding: 0.875rem 2.25rem;
+  --skin-preheader-bg: #111111;
+  --skin-preheader-text: #ffffff;
+}
+
+/* ─── Global base ─────────────────────────────────────────────── */
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--skin-bg, #ffffff);
+  color: var(--skin-text, #171717);
+  font-family: var(--skin-font-body, 'Poppins', sans-serif);
+  overflow-x: hidden;
+}
+
+/* ─── Scrollbar ───────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+* { scrollbar-width: thin; scrollbar-color: #d1d5db transparent; }
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+
+/* ─── Container ───────────────────────────────────────────────── */
+.container {
+  margin-inline: auto;
+  max-width: 80rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+@media (min-width: 768px) {
+  .container { padding-left: 2rem; padding-right: 2rem; }
+}
+@media (min-width: 1024px) {
+  .container { padding-left: 3rem; padding-right: 3rem; }
+}
+@media (min-width: 1280px) {
+  .container { padding-left: 4rem; padding-right: 4rem; }
+}
+
+/* ─── Selection ───────────────────────────────────────────────── */
+::selection { background: #000; color: #fff; }
