@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Archivo+Narrow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
 
 @import "tailwindcss";
 
@@ -7,104 +7,134 @@
 /* 1. Editorial (FarmAfrica-inspired) */
 [data-skin="editorial"] {
   --skin-bg: #F8F4EE;
+  --skin-bg-alt: #FFFFFF;
   --skin-bg-dark: #1D2E23;
+  --skin-dark: #1A2E1F;
   --skin-accent: #2D6A4F;
   --skin-accent-light: #52B788;
-  --skin-text: #1a1a1a;
-  --skin-text-muted: #5a5a5a;
+  --skin-text: #1A2E1F;
+  --skin-text-muted: #5C6B5E;
   --skin-surface: #EEE8DF;
   --skin-border: #D4C9B8;
   --skin-radius-btn: 9999px;
-  --skin-radius-card: 0.75rem;
+  --skin-radius-card: 1rem;
   --skin-font-heading: 'Playfair Display', Georgia, serif;
   --skin-font-body: 'Poppins', sans-serif;
   --skin-font-ui: 'Poppins', sans-serif;
-  --skin-spacing-section: 7rem;
+  --skin-spacing-section: 5rem;
+  --skin-section-py: 5rem;
   --skin-btn-padding: 0.75rem 2rem;
+  --skin-btn-bg: #1A2E1F;
+  --skin-btn-text: #FFFFFF;
+  --skin-btn-hover: #2D6A4F;
   --skin-preheader-bg: #1D2E23;
   --skin-preheader-text: #ffffff;
 }
 
 /* 2. Modern Clean (Laundryheap-inspired) */
 [data-skin="modern-clean"] {
-  --skin-bg: #ffffff;
+  --skin-bg: #FFFFFF;
+  --skin-bg-alt: #F5F5F5;
   --skin-bg-dark: #0a1628;
+  --skin-dark: #111111;
   --skin-accent: #0066FF;
-  --skin-accent-light: #4d94ff;
-  --skin-text: #0a1628;
-  --skin-text-muted: #64748b;
+  --skin-accent-light: #4D94FF;
+  --skin-text: #111111;
+  --skin-text-muted: #6B7280;
   --skin-surface: #f8fafc;
-  --skin-border: #e2e8f0;
+  --skin-border: #E5E7EB;
   --skin-radius-btn: 0.75rem;
-  --skin-radius-card: 1rem;
-  --skin-font-heading: 'Poppins', sans-serif;
-  --skin-font-body: 'Poppins', sans-serif;
+  --skin-radius-card: 1.25rem;
+  --skin-font-heading: 'Inter', sans-serif;
+  --skin-font-body: 'Inter', sans-serif;
   --skin-font-ui: 'Poppins', sans-serif;
-  --skin-spacing-section: 6rem;
+  --skin-spacing-section: 4rem;
+  --skin-section-py: 4rem;
   --skin-btn-padding: 0.75rem 1.75rem;
-  --skin-preheader-bg: #0a1628;
+  --skin-btn-bg: #0066FF;
+  --skin-btn-text: #FFFFFF;
+  --skin-btn-hover: #0052CC;
+  --skin-preheader-bg: #111111;
   --skin-preheader-text: #ffffff;
 }
 
 /* 3. Bold Fashion (Kecks-inspired) */
 [data-skin="bold-fashion"] {
-  --skin-bg: #ffffff;
+  --skin-bg: #FFFFFF;
+  --skin-bg-alt: #F7F7F7;
   --skin-bg-dark: #151515;
+  --skin-dark: #151515;
   --skin-accent: #151515;
-  --skin-accent-light: #444444;
+  --skin-accent-light: #FD9A52;
   --skin-text: #151515;
-  --skin-text-muted: #666666;
+  --skin-text-muted: #6B6B6B;
   --skin-surface: #f5f5f5;
-  --skin-border: #e0e0e0;
+  --skin-border: #E2E2E2;
   --skin-radius-btn: 0px;
   --skin-radius-card: 0px;
   --skin-font-heading: 'Jost', sans-serif;
-  --skin-font-body: 'Jost', sans-serif;
+  --skin-font-body: 'Archivo Narrow', sans-serif;
   --skin-font-ui: 'Jost', sans-serif;
   --skin-spacing-section: 5.625rem;
+  --skin-section-py: 5.625rem;
   --skin-btn-padding: 0.875rem 2.5rem;
+  --skin-btn-bg: #151515;
+  --skin-btn-text: #FFFFFF;
+  --skin-btn-hover: #333333;
   --skin-preheader-bg: #151515;
   --skin-preheader-text: #ffffff;
 }
 
 /* 4. Minimal Beauty (Dermastore-inspired) */
 [data-skin="minimal-beauty"] {
-  --skin-bg: #ffffff;
+  --skin-bg: #FFFFFF;
+  --skin-bg-alt: #F4F4F4;
   --skin-bg-dark: #0c3840;
+  --skin-dark: #333333;
   --skin-accent: #0EB1BB;
-  --skin-accent-light: #5ecdd4;
-  --skin-text: #1a1a1a;
-  --skin-text-muted: #6b7280;
+  --skin-accent-light: #5DCDD4;
+  --skin-text: #333333;
+  --skin-text-muted: #6D6C6C;
   --skin-surface: #f7feff;
-  --skin-border: #d1f0f2;
+  --skin-border: #DFDFDF;
   --skin-radius-btn: 1rem;
-  --skin-radius-card: 1.25rem;
-  --skin-font-heading: 'DM Sans', sans-serif;
-  --skin-font-body: 'DM Sans', sans-serif;
+  --skin-radius-card: 0.75rem;
+  --skin-font-heading: 'DM Sans', system-ui, sans-serif;
+  --skin-font-body: 'DM Sans', system-ui, sans-serif;
   --skin-font-ui: 'DM Sans', sans-serif;
-  --skin-spacing-section: 6rem;
+  --skin-spacing-section: 4rem;
+  --skin-section-py: 4rem;
   --skin-btn-padding: 0.75rem 1.75rem;
+  --skin-btn-bg: #333333;
+  --skin-btn-text: #FFFFFF;
+  --skin-btn-hover: #4F4F4F;
   --skin-preheader-bg: #0EB1BB;
   --skin-preheader-text: #ffffff;
 }
 
 /* 5. Serif Elegant (Welliam-inspired) */
 [data-skin="serif-elegant"] {
-  --skin-bg: #ffffff;
+  --skin-bg: #FFFFFF;
+  --skin-bg-alt: #F9F9F9;
   --skin-bg-dark: #111111;
-  --skin-accent: #C9A96E;
-  --skin-accent-light: #dfc49a;
-  --skin-text: #111111;
-  --skin-text-muted: #777777;
+  --skin-dark: #000000;
+  --skin-accent: #000000;
+  --skin-accent-light: #444444;
+  --skin-text: #000000;
+  --skin-text-muted: #666666;
   --skin-surface: #fafaf8;
-  --skin-border: #e8e4dc;
+  --skin-border: #D2D5D9;
   --skin-radius-btn: 0px;
   --skin-radius-card: 0px;
   --skin-font-heading: 'Lora', Georgia, serif;
   --skin-font-body: 'Outfit', sans-serif;
   --skin-font-ui: 'Outfit', sans-serif;
-  --skin-spacing-section: 6.5rem;
+  --skin-spacing-section: 4rem;
+  --skin-section-py: 4rem;
   --skin-btn-padding: 0.875rem 2.25rem;
+  --skin-btn-bg: #000000;
+  --skin-btn-text: #FFFFFF;
+  --skin-btn-hover: #333333;
   --skin-preheader-bg: #111111;
   --skin-preheader-text: #ffffff;
 }

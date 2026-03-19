@@ -4,19 +4,7 @@ import { useMotionValue, animate, motion } from 'framer-motion'
 import { useState, useEffect } from 'react'
 import useMeasure from 'react-use-measure'
 
-type InfiniteSliderProps = {
-  children: React.ReactNode
-  gap?: number
-  duration?: number
-  durationOnHover?: number
-  direction?: 'horizontal' | 'vertical'
-  reverse?: boolean
-  className?: string
-  speed?: number
-  speedOnHover?: number
-}
-
-export function InfiniteSlider({ children, gap = 16, duration = 25, durationOnHover, direction = 'horizontal', reverse = false, className, speed, speedOnHover }: InfiniteSliderProps) {
+export function InfiniteSlider({ children, gap = 16, duration = 25, durationOnHover, direction = 'horizontal', reverse = false, className, speed, speedOnHover }) {
   const actualDuration = speed ? 60 / speed * 10 : duration
   const actualHoverDuration = speedOnHover ? 60 / speedOnHover * 10 : durationOnHover
   const [currentDuration, setCurrentDuration] = useState(actualDuration)
@@ -26,7 +14,7 @@ export function InfiniteSlider({ children, gap = 16, duration = 25, durationOnHo
   const [key, setKey] = useState(0)
 
   useEffect(() => {
-    let controls: ReturnType<typeof animate>
+    let controls
     const size = direction === 'horizontal' ? width : height
     const contentSize = size + gap
     const from = reverse ? -contentSize / 2 : 0

@@ -1,11 +1,10 @@
 'use client'
 import { cn } from '@/lib/utils'
-import { motion, type HTMLMotionProps } from 'framer-motion'
+import { motion } from 'framer-motion'
 
 const GRADIENT_ANGLES = { top: 0, right: 90, bottom: 180, left: 270 }
-type Direction = keyof typeof GRADIENT_ANGLES
 
-export function ProgressiveBlur({ direction = 'bottom', blurLayers = 8, className, blurIntensity = 0.25, ...props }: { direction?: Direction; blurLayers?: number; className?: string; blurIntensity?: number } & HTMLMotionProps<'div'>) {
+export function ProgressiveBlur({ direction = 'bottom', blurLayers = 8, className, blurIntensity = 0.25, ...props }) {
   const layers = Math.max(blurLayers, 2)
   const segmentSize = 1 / (blurLayers + 1)
   return (

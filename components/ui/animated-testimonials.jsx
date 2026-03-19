@@ -4,9 +4,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { useEffect, useState, useCallback } from "react"
 import { cn } from "@/lib/utils"
 
-type Testimonial = { quote: string; name: string; designation: string; src: string }
-
-export const AnimatedTestimonials = ({ testimonials, autoplay = true, className }: { testimonials: Testimonial[]; autoplay?: boolean; className?: string }) => {
+export const AnimatedTestimonials = ({ testimonials, autoplay = true, className }) => {
   const [active, setActive] = useState(0)
   const [rotations] = useState(() => testimonials.map(() => Math.floor(Math.random() * 21) - 10))
 
@@ -29,7 +27,7 @@ export const AnimatedTestimonials = ({ testimonials, autoplay = true, className 
                 animate={{ opacity: index === active ? 1 : 0.7, scale: index === active ? 1 : 0.95, rotate: index === active ? 0 : rotations[index], zIndex: index === active ? 10 : testimonials.length - index, y: index === active ? [0, -40, 0] : 0 }}
                 exit={{ opacity: 0, scale: 0.9 }} transition={{ duration: 0.4, ease: "easeInOut" }}
                 className="absolute inset-0 origin-bottom">
-                <img src={t.src} alt={t.name} className="h-full w-full object-cover object-center" style={{ borderRadius: 'var(--skin-radius-card)' }} />
+                <img src={t.src} alt={t.name} className="h-full w-full object-cover object-center" style={{ borderRadius: 'var(--skin-radius-card, 0.75rem)' }} />
               </motion.div>
             ))}
           </AnimatePresence>
@@ -45,11 +43,11 @@ export const AnimatedTestimonials = ({ testimonials, autoplay = true, className 
             </motion.p>
           </motion.div>
           <div className="flex gap-3 mt-8">
-            <button onClick={handlePrev} className="h-9 w-9 flex items-center justify-center transition-opacity hover:opacity-70" style={{ border: '1px solid var(--skin-border)', borderRadius: 'var(--skin-radius-btn)', background: 'var(--skin-bg-alt)' }}>
-              <ArrowLeft className="h-4 w-4" />
+            <button onClick={handlePrev} className="h-9 w-9 flex items-center justify-center transition-opacity hover:opacity-70" style={{ border: '1px solid var(--skin-border)', borderRadius: 'var(--skin-radius-btn, 0.5rem)', background: 'var(--skin-surface, var(--skin-bg))' }}>
+              <ArrowLeft className="h-4 w-4" style={{ color: 'var(--skin-text)' }} />
             </button>
-            <button onClick={handleNext} className="h-9 w-9 flex items-center justify-center transition-opacity hover:opacity-70" style={{ border: '1px solid var(--skin-border)', borderRadius: 'var(--skin-radius-btn)', background: 'var(--skin-bg-alt)' }}>
-              <ArrowRight className="h-4 w-4" />
+            <button onClick={handleNext} className="h-9 w-9 flex items-center justify-center transition-opacity hover:opacity-70" style={{ border: '1px solid var(--skin-border)', borderRadius: 'var(--skin-radius-btn, 0.5rem)', background: 'var(--skin-surface, var(--skin-bg))' }}>
+              <ArrowRight className="h-4 w-4" style={{ color: 'var(--skin-text)' }} />
             </button>
           </div>
         </div>
