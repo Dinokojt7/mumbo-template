@@ -16,7 +16,7 @@ const nav = [
 ]
 
 const products = [
-  { name: "Graphic Hoodie", price: "R899", category: "Hoodies", image: `https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=600&q=80` },
+  { name: "Graphic Hoodie", price: "R899", category: "Hoodies", image: `https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=600&q=80` },
   { name: "Cargos", price: "R1,199", category: "Bottoms", image: `https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80` },
   { name: "Bucket Hat", price: "R399", category: "Accessories", image: `https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&q=80` },
   { name: "Chunky Sneakers", price: "R1,499", category: "Footwear", image: `https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80` },
@@ -36,7 +36,7 @@ export default function RetailA() {
   return (
     <div data-skin="bold-fashion" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 71 234 5678" hours="Mon–Sat: 9am–6pm" announcement="New drop every Friday · Free returns · Nationwide delivery" />
-      <Navbar logoEl={<BlocLogo />} businessName="BLOC" nav={nav} ctaText="Shop Drop" ctaHref="#shop" transparent />
+      <Navbar logoEl={<BlocLogo />} businessName="BLOC" nav={nav} ctaText="Shop Drop" ctaHref="#shop" transparent hasPreHeader />
       <Hero
         headline="This Season's Drop Is Live."
         subheadline="Street-ready pieces that move with the culture."

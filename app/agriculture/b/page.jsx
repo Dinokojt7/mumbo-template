@@ -9,6 +9,7 @@ import FAQ from "@/components/sections/FAQ"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { CapeFarmLogo } from "@/components/ui/BrandLogos"
+import { Sprout, FlaskConical, Package } from "lucide-react"
 
 const nav = [
   { label: "Products", href: "#products" },
@@ -25,9 +26,9 @@ const products = [
 ]
 
 const services = [
-  { icon: "🌿", title: "Contract Growing", description: "We partner with retailers to grow and supply certified natural products at scale." },
-  { icon: "🔬", title: "Product Development", description: "Working with brands to develop new natural wellness formulations." },
-  { icon: "📦", title: "Private Label", description: "White-label production for wellness and health brands." },
+  { icon: <Sprout className="h-7 w-7" />, title: "Contract Growing", description: "We partner with retailers to grow and supply certified natural products at scale." },
+  { icon: <FlaskConical className="h-7 w-7" />, title: "Product Development", description: "Working with brands to develop new natural wellness formulations." },
+  { icon: <Package className="h-7 w-7" />, title: "Private Label", description: "White-label production for wellness and health brands." },
 ]
 
 const stats = [
@@ -52,13 +53,13 @@ const faq = [
 export default function AgricultureB() {
   return (
     <div data-skin="modern-clean" style={{ fontFamily: 'var(--skin-font-body)' }}>
-      <Navbar logoEl={<CapeFarmLogo />} businessName="CapeFarm Naturals" nav={nav} ctaText="Shop Products" ctaHref="#products" transparent />
+      <Navbar logoEl={<CapeFarmLogo />} businessName="CapeFarm Naturals" nav={nav} ctaText="Shop Products" ctaHref="#products" transparent={false} />
       <Hero
         headline="Nature Farmed. Wellness Delivered."
         subheadline="Certified organic plant-based wellness products grown on our family farm in the Western Cape."
         ctaText="Shop Now"
         ctaSecondaryText="Our Story"
-        image={`https://images.unsplash.com/photo-1464226184884-fa280b87107a?w=1400&q=80`}
+        image={`https://images.unsplash.com/photo-1533616688419-b12f3e9a4a8e?w=1400&q=80`}
         variant="split"
       />
       <StatsStrip stats={stats} variant="accent" />
@@ -67,7 +68,7 @@ export default function AgricultureB() {
       <About
         title="From Our Farm to Your Table"
         body="CapeFarm Naturals has been cultivating medicinal and wellness plants on our family farm near Ceres since 2003. Every product is harvested by hand, minimally processed, and packaged to preserve maximum potency and flavour."
-        image={`https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=900&q=80`}
+        image={`https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=900&q=80`}
         bullets={["ECOCERT organic certified", "No pesticides or artificial additives", "Hand-harvested in season", "Traceable from farm to pack"]}
         variant="image-left"
       />

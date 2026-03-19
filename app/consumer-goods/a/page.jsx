@@ -47,7 +47,7 @@ export default function ConsumerGoodsA() {
   return (
     <div data-skin="minimal-beauty" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 61 234 5678" hours="Mon–Fri: 8am–5pm" announcement="Free shaker with orders over R800 · Use code SHAKE" variant="accent" />
-      <Navbar logoEl={<PeakFormLogo />} businessName="PeakForm" nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent={false} />
+      <Navbar logoEl={<PeakFormLogo />} businessName="PeakForm" nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent={false} hasPreHeader />
       <Hero
         headline="Supplements You Can Actually Trust"
         subheadline="PeakForm makes clean, effective sports nutrition — locally produced, globally certified."
@@ -55,6 +55,7 @@ export default function ConsumerGoodsA() {
         ctaSecondaryText="Our Story"
         image={`https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=1400&q=80`}
         variant="split"
+        hasPreHeader
       />
       <StatsStrip stats={stats} variant="accent" />
       <Products products={products} title="Our Products" />

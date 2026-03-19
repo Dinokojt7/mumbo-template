@@ -40,7 +40,7 @@ export default function ConsumerGoodsB() {
   return (
     <div data-skin="editorial" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 21 876 5432" hours="Mon–Sat: 9am–5pm" announcement="Wine club members enjoy 20% off all orders · Join free today" />
-      <Navbar logoEl={<RecolteLogo />} businessName="Récolte Estate" nav={nav} ctaText="Shop Wines" ctaHref="#wines" transparent />
+      <Navbar logoEl={<RecolteLogo />} businessName="Récolte Estate" nav={nav} ctaText="Shop Wines" ctaHref="#wines" transparent hasPreHeader />
       <Hero
         headline="Wine Grown in the Shadow of the Mountains"
         subheadline="Récolte Estate wines carry the soul of the Western Cape in every bottle."
@@ -55,7 +55,7 @@ export default function ConsumerGoodsB() {
       <About
         title="Soil. Sun. Story."
         body="Récolte Estate has been producing award-winning wines in Stellenbosch since 1987. Our vineyards sit at 400m above sea level where cool mountain breezes and mineral-rich soils create the perfect conditions for wines of extraordinary character and depth."
-        image={`https://images.unsplash.com/photo-1464226184884-fa280b87107a?w=900&q=80`}
+        image={`https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80`}
         bullets={["Third-generation family estate", "100% estate-grown grapes", "Gold medal — Decanter World Wine Awards 2023", "Available in 28 countries"]}
         variant="image-right"
       />

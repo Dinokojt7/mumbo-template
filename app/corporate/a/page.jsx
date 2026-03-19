@@ -11,6 +11,7 @@ import FAQ from "@/components/sections/FAQ"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { MotapaneLogo } from "@/components/ui/BrandLogos"
+import { Scale, ClipboardList, Sprout } from "lucide-react"
 
 const nav = [
   { label: "Home", href: "#" },
@@ -20,9 +21,9 @@ const nav = [
 ]
 
 const services = [
-  { icon: "⚖️", title: "Corporate Law", description: "From shareholder agreements and board restructuring to JSE compliance and BEE transactions — we handle the legal architecture that underpins your business.", image: `https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=80` },
-  { icon: "📋", title: "Compliance Advisory", description: "Staying ahead of the Companies Act, POPIA, and sector-specific regulation is a full-time job. We make it our job so your team can focus on growth.", image: `https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80` },
-  { icon: "🌾", title: "Agri-Finance & Land Rights", description: "We advise on agricultural land transactions, SPLUMA applications, rural development financing, and land claim matters across all nine provinces.", image: `https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?w=600&q=80` },
+  { icon: <Scale className="h-7 w-7" />, title: "Corporate Law", description: "From shareholder agreements and board restructuring to JSE compliance and BEE transactions — we handle the legal architecture that underpins your business.", image: `https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=80` },
+  { icon: <ClipboardList className="h-7 w-7" />, title: "Compliance Advisory", description: "Staying ahead of the Companies Act, POPIA, and sector-specific regulation is a full-time job. We make it our job so your team can focus on growth.", image: `https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80` },
+  { icon: <Sprout className="h-7 w-7" />, title: "Agri-Finance & Land Rights", description: "We advise on agricultural land transactions, SPLUMA applications, rural development financing, and land claim matters across all nine provinces.", image: `https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?w=600&q=80` },
 ]
 
 const stats = [
@@ -61,7 +62,7 @@ export default function CorporateA() {
   return (
     <div data-skin="editorial" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 11 234 5678" hours="Mon–Fri: 8am–5pm" announcement="Trusted corporate legal advisors since 2009 · Book your consultation today" />
-      <Navbar logoEl={<MotapaneLogo />} businessName="Motapane Advisory" nav={nav} ctaText="Book Consultation" ctaHref="#contact" transparent={false} />
+      <Navbar logoEl={<MotapaneLogo />} businessName="Motapane Advisory" nav={nav} ctaText="Book Consultation" ctaHref="#contact" transparent={false} hasPreHeader />
       <Hero
         headline="Corporate Legal Counsel That Moves at the Speed of Business"
         subheadline="Motapane Advisory delivers commercially sharp legal strategy for South Africa's most ambitious companies — from Sandton boardrooms to Limpopo farmland."

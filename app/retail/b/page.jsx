@@ -8,6 +8,7 @@ import FAQ from "@/components/sections/FAQ"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { HeirloomLogo } from "@/components/ui/BrandLogos"
+import { Gift, Home as HomeIcon, Package } from "lucide-react"
 
 const nav = [
   { label: "Shop", href: "#shop" },
@@ -24,9 +25,9 @@ const products = [
 ]
 
 const services = [
-  { icon: "🎁", title: "Gift Curation", description: "We curate personalised gift boxes for every occasion — delivered with care." },
-  { icon: "🏡", title: "Interior Styling", description: "Our in-store stylists help you find pieces that transform your space." },
-  { icon: "📦", title: "Gift Wrapping", description: "Beautiful packaging for every purchase, on request." },
+  { icon: <Gift className="h-7 w-7" />, title: "Gift Curation", description: "We curate personalised gift boxes for every occasion — delivered with care." },
+  { icon: <HomeIcon className="h-7 w-7" />, title: "Interior Styling", description: "Our in-store stylists help you find pieces that transform your space." },
+  { icon: <Package className="h-7 w-7" />, title: "Gift Wrapping", description: "Beautiful packaging for every purchase, on request." },
 ]
 
 const testimonials = [
@@ -44,7 +45,7 @@ const faq = [
 export default function RetailB() {
   return (
     <div data-skin="serif-elegant" style={{ fontFamily: 'var(--skin-font-body)' }}>
-      <Navbar logoEl={<HeirloomLogo />} businessName="Heirloom & Co." nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent />
+      <Navbar logoEl={<HeirloomLogo />} businessName="Heirloom & Co." nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent={false} />
       <Hero
         headline="Objects With Stories. Spaces With Soul."
         subheadline="Curated homeware, gifts, and lifestyle products for those who believe in quality over quantity."

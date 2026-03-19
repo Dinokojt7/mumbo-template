@@ -9,6 +9,7 @@ import FAQ from "@/components/sections/FAQ"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { KoraLogo } from "@/components/ui/BrandLogos"
+import { TrendingUp, RefreshCcw, Settings2, BarChart2 } from "lucide-react"
 
 const nav = [
   { label: "Home", href: "#" },
@@ -18,10 +19,10 @@ const nav = [
 ]
 
 const services = [
-  { icon: "📊", title: "Growth Strategy", description: "We help founder-led businesses move from plateaus to scale — identifying the revenue levers, channel strategies, and market moves that actually work in the SA context." },
-  { icon: "🔄", title: "Digital Transformation", description: "From legacy systems to modern ops infrastructure — we map your processes, identify automation opportunities, and manage implementation without disrupting your team." },
-  { icon: "⚙️", title: "Ops Efficiency", description: "We audit how your business runs day-to-day and rebuild the systems, reporting structures, and team workflows that remove friction and increase output." },
-  { icon: "📈", title: "Business Valuation", description: "Accurate, defensible valuations for M&A transactions, investor fundraising, BEE restructuring, and shareholder buyouts." },
+  { icon: <TrendingUp className="h-7 w-7" />, title: "Growth Strategy", description: "We help founder-led businesses move from plateaus to scale — identifying the revenue levers, channel strategies, and market moves that actually work in the SA context." },
+  { icon: <RefreshCcw className="h-7 w-7" />, title: "Digital Transformation", description: "From legacy systems to modern ops infrastructure — we map your processes, identify automation opportunities, and manage implementation without disrupting your team." },
+  { icon: <Settings2 className="h-7 w-7" />, title: "Ops Efficiency", description: "We audit how your business runs day-to-day and rebuild the systems, reporting structures, and team workflows that remove friction and increase output." },
+  { icon: <BarChart2 className="h-7 w-7" />, title: "Business Valuation", description: "Accurate, defensible valuations for M&A transactions, investor fundraising, BEE restructuring, and shareholder buyouts." },
 ]
 
 const stats = [
@@ -52,7 +53,7 @@ const faq = [
 export default function CorporateB() {
   return (
     <div data-skin="modern-clean" style={{ fontFamily: 'var(--skin-font-body)' }}>
-      <Navbar logoEl={<KoraLogo />} businessName="Kora Solutions" nav={nav} ctaText="Free Consultation" ctaHref="#contact" transparent />
+      <Navbar logoEl={<KoraLogo />} businessName="Kora Solutions" nav={nav} ctaText="Free Consultation" ctaHref="#contact" transparent={false} />
       <Hero
         headline="We Build the Systems That Scale Your Business"
         subheadline="Kora Solutions is a B2B strategy consultancy based in Sandton — helping South African growth businesses turn ambition into operational reality."

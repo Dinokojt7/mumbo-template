@@ -17,7 +17,7 @@ const nav = [
 ]
 
 const products = [
-  { name: "Oversized Hoodie", price: "R1,199", category: "Hoodies", image: `https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=600&q=80` },
+  { name: "Oversized Hoodie", price: "R1,199", category: "Hoodies", image: `https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=600&q=80` },
   { name: "Cargo Pant", price: "R1,399", category: "Bottoms", image: `https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80` },
   { name: "Drop-Shoulder Tee", price: "R699", category: "Tops", image: `https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80` },
   { name: "Bucket Hat", price: "R499", category: "Accessories", image: `https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&q=80` },
@@ -42,7 +42,7 @@ export default function LifestyleA() {
   return (
     <div data-skin="bold-fashion" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 81 234 5678" hours="Mon–Fri: 9am–6pm" announcement="Free shipping on orders over R500 · New drop just landed" />
-      <Navbar logoEl={<KXXXLogo />} businessName="KXXX Studio" nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent />
+      <Navbar logoEl={<KXXXLogo />} businessName="KXXX Studio" nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent hasPreHeader />
       <Hero
         headline="Wear the Culture. Own the Block."
         subheadline="KXXX Studio is a Johannesburg creative label dropping limited streetwear for those who move the culture forward — not chase it."

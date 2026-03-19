@@ -37,8 +37,8 @@
   --skin-bg-alt: #F5F5F5;
   --skin-bg-dark: #0a1628;
   --skin-dark: #111111;
-  --skin-accent: #0066FF;
-  --skin-accent-light: #4D94FF;
+  --skin-accent: #2563EB;
+  --skin-accent-light: #60A5FA;
   --skin-text: #111111;
   --skin-text-muted: #6B7280;
   --skin-surface: #f8fafc;
@@ -51,9 +51,9 @@
   --skin-spacing-section: 4rem;
   --skin-section-py: 4rem;
   --skin-btn-padding: 0.75rem 1.75rem;
-  --skin-btn-bg: #0066FF;
+  --skin-btn-bg: #2563EB;
   --skin-btn-text: #FFFFFF;
-  --skin-btn-hover: #0052CC;
+  --skin-btn-hover: #1D4ED8;
   --skin-preheader-bg: #111111;
   --skin-preheader-text: #ffffff;
 }

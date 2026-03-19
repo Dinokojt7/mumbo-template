@@ -11,6 +11,7 @@ import FAQ from "@/components/sections/FAQ"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { SparkleLogo } from "@/components/ui/BrandLogos"
+import { Building2, Home, Sparkles, AppWindow, Layers, HardHat } from "lucide-react"
 
 const nav = [
   { label: "Home", href: "#" },
@@ -20,12 +21,12 @@ const nav = [
 ]
 
 const services = [
-  { icon: "🏢", title: "Commercial Cleaning", description: "Daily, weekly, or monthly cleaning solutions for offices and commercial spaces." },
-  { icon: "🏠", title: "Residential Cleaning", description: "Professional home cleaning services — once-off or recurring." },
-  { icon: "✨", title: "Deep Cleaning", description: "Intensive top-to-bottom cleans for move-ins, move-outs, or seasonal refreshes." },
-  { icon: "🪟", title: "Window & Exterior", description: "Crystal-clear window washing and exterior surface cleaning." },
-  { icon: "🛋️", title: "Upholstery & Carpet", description: "Steam cleaning for carpets, rugs, and upholstery." },
-  { icon: "🏗️", title: "Post-Construction", description: "Thorough cleaning after renovations or building work." },
+  { icon: <Building2 className="h-7 w-7" />, title: "Commercial Cleaning", description: "Daily, weekly, or monthly cleaning solutions for offices and commercial spaces." },
+  { icon: <Home className="h-7 w-7" />, title: "Residential Cleaning", description: "Professional home cleaning services — once-off or recurring." },
+  { icon: <Sparkles className="h-7 w-7" />, title: "Deep Cleaning", description: "Intensive top-to-bottom cleans for move-ins, move-outs, or seasonal refreshes." },
+  { icon: <AppWindow className="h-7 w-7" />, title: "Window & Exterior", description: "Crystal-clear window washing and exterior surface cleaning." },
+  { icon: <Layers className="h-7 w-7" />, title: "Upholstery & Carpet", description: "Steam cleaning for carpets, rugs, and upholstery." },
+  { icon: <HardHat className="h-7 w-7" />, title: "Post-Construction", description: "Thorough cleaning after renovations or building work." },
 ]
 
 const stats = [
@@ -63,7 +64,7 @@ export default function ServicesA() {
   return (
     <div data-skin="modern-clean" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 11 987 6543" hours="Mon–Sat: 7am–6pm" announcement="Get 20% off your first clean — use code FIRST20" />
-      <Navbar logoEl={<SparkleLogo />} businessName="Sparkle Pro" nav={nav} ctaText="Get a Quote" ctaHref="#contact" transparent />
+      <Navbar logoEl={<SparkleLogo />} businessName="Sparkle Pro" nav={nav} ctaText="Get a Quote" ctaHref="#contact" transparent hasPreHeader />
       <Hero
         headline="A Cleaner Space. A Clearer Mind."
         subheadline="Professional cleaning services for homes and businesses across Johannesburg."

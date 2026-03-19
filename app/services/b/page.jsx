@@ -8,6 +8,7 @@ import FAQ from "@/components/sections/FAQ"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { VantageLogo } from "@/components/ui/BrandLogos"
+import { UserSearch, Briefcase, Timer, Globe } from "lucide-react"
 
 const nav = [
   { label: "Home", href: "#" },
@@ -17,10 +18,10 @@ const nav = [
 ]
 
 const services = [
-  { icon: "👤", title: "Executive Search", description: "Identifying and attracting C-suite and senior leadership talent across industries." },
-  { icon: "🏢", title: "Permanent Placement", description: "End-to-end permanent recruitment for mid to senior-level positions." },
-  { icon: "⏱️", title: "Contract Staffing", description: "Flexible contract and temporary staffing solutions for project-based needs." },
-  { icon: "🌍", title: "International Placements", description: "Connecting South African talent with global opportunities and vice versa." },
+  { icon: <UserSearch className="h-7 w-7" />, title: "Executive Search", description: "Identifying and attracting C-suite and senior leadership talent across industries." },
+  { icon: <Briefcase className="h-7 w-7" />, title: "Permanent Placement", description: "End-to-end permanent recruitment for mid to senior-level positions." },
+  { icon: <Timer className="h-7 w-7" />, title: "Contract Staffing", description: "Flexible contract and temporary staffing solutions for project-based needs." },
+  { icon: <Globe className="h-7 w-7" />, title: "International Placements", description: "Connecting South African talent with global opportunities and vice versa." },
 ]
 
 const steps = [
@@ -44,7 +45,7 @@ const faq = [
 export default function ServicesB() {
   return (
     <div data-skin="serif-elegant" style={{ fontFamily: 'var(--skin-font-body)' }}>
-      <Navbar logoEl={<VantageLogo />} businessName="Vantage Talent" nav={nav} ctaText="Partner With Us" ctaHref="#contact" transparent />
+      <Navbar logoEl={<VantageLogo />} businessName="Vantage Talent" nav={nav} ctaText="Partner With Us" ctaHref="#contact" transparent={false} />
       <Hero
         headline="Exceptional People. Exceptional Results."
         subheadline="Vantage Talent connects organisations with the leaders who will shape their future."

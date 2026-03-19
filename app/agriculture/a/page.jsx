@@ -10,6 +10,7 @@ import Trust from "@/components/sections/Trust"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { GreenRootsLogo } from "@/components/ui/BrandLogos"
+import { Sprout, Droplets, Leaf, LayoutGrid } from "lucide-react"
 
 const nav = [
   { label: "Home", href: "#" },
@@ -19,10 +20,10 @@ const nav = [
 ]
 
 const services = [
-  { icon: "🌱", title: "Crop Consulting", description: "Expert agronomic advice to maximise yields and soil health on your farm." },
-  { icon: "💧", title: "Irrigation Planning", description: "Water-efficient irrigation system design and installation across all scales." },
-  { icon: "🌿", title: "Organic Certification", description: "Guiding farms through the organic certification process from start to finish." },
-  { icon: "📊", title: "Farm Management", description: "Full farm management services including labour, logistics, and compliance." },
+  { icon: <Sprout className="h-7 w-7" />, title: "Crop Consulting", description: "Expert agronomic advice to maximise yields and soil health on your farm." },
+  { icon: <Droplets className="h-7 w-7" />, title: "Irrigation Planning", description: "Water-efficient irrigation system design and installation across all scales." },
+  { icon: <Leaf className="h-7 w-7" />, title: "Organic Certification", description: "Guiding farms through the organic certification process from start to finish." },
+  { icon: <LayoutGrid className="h-7 w-7" />, title: "Farm Management", description: "Full farm management services including labour, logistics, and compliance." },
 ]
 
 const stats = [
@@ -54,7 +55,7 @@ export default function AgricultureA() {
   return (
     <div data-skin="editorial" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 51 234 5678" hours="Mon–Fri: 7am–5pm" announcement="Spring season advisory bookings now open · Limited slots" />
-      <Navbar logoEl={<GreenRootsLogo />} businessName="GreenRoots Agri" nav={nav} ctaText="Get Advice" ctaHref="#contact" transparent />
+      <Navbar logoEl={<GreenRootsLogo />} businessName="GreenRoots Agri" nav={nav} ctaText="Get Advice" ctaHref="#contact" transparent={false} hasPreHeader />
       <Hero
         headline="Growing Better Farms. Building Better Futures."
         subheadline="Specialist agronomy and farm management services across South Africa."
@@ -70,7 +71,7 @@ export default function AgricultureA() {
       <About
         title="Rooted in the Land. Committed to the Farmer."
         body="GreenRoots Agri was founded by agronomists who grew up on South African farms and understand the realities of farming here. We combine scientific expertise with practical, on-the-ground knowledge to help farmers grow more — with less."
-        image={`https://images.unsplash.com/photo-1464226184884-fa280b87107a?w=900&q=80`}
+        image={`https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=900&q=80`}
         bullets={["Registered professional agronomists", "Soil and water testing lab on-site", "Works with smallholders and large commercial farms", "Fluent in Afrikaans, Zulu, Sesotho"]}
         variant="image-right"
       />

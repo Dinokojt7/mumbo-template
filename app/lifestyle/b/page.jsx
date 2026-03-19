@@ -8,6 +8,7 @@ import Testimonials from "@/components/sections/Testimonials"
 import CTA from "@/components/sections/CTA"
 import Footer from "@/components/sections/Footer"
 import { LumeLogo } from "@/components/ui/BrandLogos"
+import { Sun, Moon, Target } from "lucide-react"
 
 const nav = [
   { label: "Shop", href: "#shop" },
@@ -26,9 +27,9 @@ const products = [
 ]
 
 const services = [
-  { icon: "☀️", title: "Morning Ritual", description: "Cleanser → Brightening Toner → Hydra-Glow Serum → SPF 50+ Daily Shield. Four steps that protect and prep your skin for whatever the day brings." },
-  { icon: "🌙", title: "Night Ritual", description: "Double cleanse → Repair Night Cream → Eye Revival Gel. While you sleep, active ingredients in our formulas rebuild your skin barrier from within." },
-  { icon: "🎯", title: "Targeted Treatment", description: "Stack the Barrier Balm and Hydra-Glow Serum for intense hydration and repair when your skin needs more than a standard routine can deliver." },
+  { icon: <Sun className="h-7 w-7" />, title: "Morning Ritual", description: "Cleanser → Brightening Toner → Hydra-Glow Serum → SPF 50+ Daily Shield. Four steps that protect and prep your skin for whatever the day brings." },
+  { icon: <Moon className="h-7 w-7" />, title: "Night Ritual", description: "Double cleanse → Repair Night Cream → Eye Revival Gel. While you sleep, active ingredients in our formulas rebuild your skin barrier from within." },
+  { icon: <Target className="h-7 w-7" />, title: "Targeted Treatment", description: "Stack the Barrier Balm and Hydra-Glow Serum for intense hydration and repair when your skin needs more than a standard routine can deliver." },
 ]
 
 const testimonials = [
@@ -41,7 +42,7 @@ export default function LifestyleB() {
   return (
     <div data-skin="minimal-beauty" style={{ fontFamily: 'var(--skin-font-body)' }}>
       <PreHeader phone="+27 21 456 7890" hours="Mon–Sat: 9am–7pm" announcement="Free consultation with every first order this month · Nationwide delivery in 48 hours" variant="accent" />
-      <Navbar logoEl={<LumeLogo />} businessName="Lumé Skin" nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent={false} />
+      <Navbar logoEl={<LumeLogo />} businessName="Lumé Skin" nav={nav} ctaText="Shop Now" ctaHref="#shop" transparent={false} hasPreHeader />
       <Hero
         headline="Skin That Feels Like Itself Again"
         subheadline="Lumé is Cape Town-formulated skincare clinically tested for South African skin — no parabens, no sulphates, no guesswork."
@@ -49,6 +50,7 @@ export default function LifestyleB() {
         ctaSecondaryText="Explore Rituals"
         image={`https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1400&q=80`}
         variant="split"
+        hasPreHeader
       />
       <Products products={products} title="The Range" />
       <Services services={services} title="Build Your Ritual" subtitle="Every Lumé product is designed to work harder when layered within a ritual." variant="cards" />
